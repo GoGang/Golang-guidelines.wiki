@@ -93,6 +93,7 @@ Mock de fonction
 En go les fonctions sont des citoyens de première classe du langage, on peut notamment les affecter à des variable. Il est donc possible de déclarer une variable pointant vers la fonction d'accès au réseau, et de redéfinir cette variable dans le cas de tests pour substituer à l'implémentation "réseau" une implémentation "locale".
 
 __Exemple__:
+
 	// Code de production
 	var httpGet = http.Get
 
