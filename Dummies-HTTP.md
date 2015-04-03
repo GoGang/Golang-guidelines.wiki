@@ -129,4 +129,7 @@ __Inconvénients__:
 
 La solution simple, élégante et qui ne marche pas
 ---
-On pourrait profiter du fait que tous les appels http qui utilisent le package http passent par un object [Client](http://golang.org/pkg/net/http/#Client), le plus souvent par la variable DefaultClient qui en est une instance. Redéfinir DefaultClient, ou instancier un client maison qui ferait office de fake, pourrait sembler une bonne idée, dans la mesure ou il pourrait n'y avoir aucun impact sur le code de production. Dans les faits, sorti des cas simples, cette solution peut devenir un problème. Il faut dans ce cas discriminer les différents clients http, pour choisir lequel mocker, et donc à instancier plusieurs Clients. On se retrouve avec une indirection très similaire à un mock "objet", en plus fastidieux.
+On pourrait profiter du fait que tous les appels http qui utilisent le package http passent par un object [Client](http://golang.org/pkg/net/http/#Client), le plus souvent par la variable DefaultClient qui en est une instance. Redéfinir DefaultClient, ou instancier un client maison qui ferait office de fake, pourrait sembler une bonne idée, dans la mesure ou il pourrait n'y avoir aucun impact sur le code de production. Dans les faits, sorti des cas simples, cette solution peut devenir un problème. Il faut dans ce cas discriminer les différents serveurs auxquels on accède, pour choisir lequel mocker, et donc à instancier plusieurs Clients(1). On se retrouve avec une indirection très similaire à un mock "objet", en plus fastidieux.
+
+
+(1) L'alternative est de n'isoler dans son cas de test une sous partie du fonctionnel de l'application qui n'a besoin d'effectuer qu'un seul appel http. Ça n'est pas forcément toujours possible et souvent contraignant.
