@@ -9,7 +9,7 @@ Le package test/http/httptest propose des implémentations prêtes à l'emploi. 
 * ResponseRecorder
 
 ### ResponseRecorder
-Comme indiqué dans la documentation de référence, le ResponseRecorder est une implémentation de l'interface ResponseWriter qui enregistre ses modifications, en vue d'une inspection par les tests.
+Comme indiqué dans la [Documentation de référence](http://golang.org/pkg/net/http/httptest/), le ResponseRecorder est une implémentation de l'interface ResponseWriter qui enregistre ses modifications, en vue d'une inspection par les tests.
 
 Dans un cas de test, cette implémentation est passée au handler à tester, ainsi qu'une requête forgée pour l'occasion simulant un appel réel. Le ResponseRecorder va stocker notamment dans sa structure :
 * le code HTTP renvoyé par le handler
