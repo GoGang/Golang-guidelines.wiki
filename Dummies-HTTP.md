@@ -79,7 +79,7 @@ __Exemple__ :
 	}
 	
 	func TestTest(t *testing.T) {
-		connecteur := &ConnecteurToujoursOk{}
+		connecteur = &ConnecteurToujoursOk{}
 		// le test proprement dit vient ici
 	}
 
