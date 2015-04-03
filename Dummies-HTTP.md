@@ -21,7 +21,7 @@ L'instanciation se fait par l'appel à la méthode NewRecorder().
 Forger la requête est relativement trivial, dans la mesure où l'URL n'a pas d'importance, puisque seul le header est testé.
 
 ### Server
-Si on veut tester plus largement, jusqu'a simuler précisément un test d'intégration, l'implémentation Server de httptest permet de démarrer un serveur qui joue le rôle d'un module connexe au module à tester.
+Si on veut tester plus largement, jusqu'a simuler précisément un test d'intégration, l'implémentation [Server](http://golang.org/pkg/net/http/httptest/#Server) de httptest permet de démarrer un serveur qui joue le rôle d'un module connexe au module à tester.
 
 Ce serveur utilise un handler ad-hoc servant uniquement a test en cours. On peut alors soit tester en appelant le handler, soit démarrer l'application complète et la soumettre à une requête qui va déclencher
 le traitement à tester.
