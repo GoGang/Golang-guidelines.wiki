@@ -106,7 +106,6 @@ __Exemple__:
 	}
 
 	// Code de test
-
 	func TestTest(t *testing.T) {
 		httpGet = func(url string) (response, error) {
 			resp, _ := http.NewResponse(Status: 200}
