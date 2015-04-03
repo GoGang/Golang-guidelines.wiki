@@ -2,6 +2,10 @@
 Dummies http en go
 ===
 
+On fait pas mal de HTTP, donc on en teste pas mal. Ci-dessous quelques techniques qu'on utilise ou qu'on a utilisées.
+
+Pour un aperçu des tests en go : [la présentation d'A. Gerrand](https://talks.golang.org/2014/testing.slide#1)
+
 Utilisation du package test/http/httptest
 ---
 Le package test/http/httptest propose des implémentations prêtes à l'emploi. Deux types :
@@ -107,7 +111,7 @@ __Exemple__:
 
 	// Code de test
 	func TestTest(t *testing.T) {
-		httpGet = func(url string) (response, error) {
+		httpGet = func(url string) (http.Response, error) {
 			resp, _ := http.NewResponse(Status: 200}
 			return resp, nil
 		}
