@@ -8,7 +8,8 @@ Pour un aperçu des tests en go : [la présentation d'A. Gerrand](https://talks.
 
 Utilisation du package test/http/httptest
 ---
-Le package test/http/httptest propose des implémentations prêtes à l'emploi. Deux types :
+
+Couvert dans la [présentation](https://talks.golang.org/2014/testing.slide#1) susmentionnée, le package test/http/httptest propose des implémentations prêtes à l'emploi. Deux types :
 * Server
 * ResponseRecorder
 
