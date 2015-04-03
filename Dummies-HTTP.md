@@ -1,5 +1,5 @@
 
-Dummies http en go
+Dummies HTTP en go
 ===
 
 On fait pas mal de HTTP, donc on en teste pas mal. Ci-dessous quelques techniques qu'on utilise ou qu'on a utilisées.
